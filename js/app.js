@@ -8,10 +8,10 @@
   // BRANCHES: the same 9 boxes are shown for every year.
   // ---------------------------------------------------------------
   const BRANCHES = [
-    { code: "COMP",  name: "Computer Engineering" },
+    { code: "CS",  name: "Computer Engineering" },
     { code: "IT",    name: "Information Technology" },
-    { code: "ELEC",  name: "Electrical Engineering" },
-    { code: "ETRX",  name: "Electronics Engineering" },
+    { code: "EC",  name: "Electronics Engineering" },
+    { code: "EE",  name: "Electrical Engineering" },
     { code: "EXTC",  name: "Electronics & Telecommunication Engg." },
     { code: "MECH",  name: "Mechanical Engineering" },
     { code: "CIVIL", name: "Civil Engineering" },
@@ -35,17 +35,17 @@
   const NOTES = {
     1: {},
     2: {
-      COMP: [
-        { label: "SY COMP Notes", link: "https://drive.google.com/drive/folders/1jcaFihuUBcE0U8w4_e-e8jahABKaGmKj" },
+      CS: [
+        { label: "SY CS Notes", link: "https://drive.google.com/drive/folders/1jcaFihuUBcE0U8w4_e-e8jahABKaGmKj" },
       ],
       IT: [
         { label: "SY IT Notes", link: "https://drive.google.com/drive/folders/1yuyhDMoSsTO4bEhE-adSSGmg7aZhD1yR" },
       ],
-      ELEC: [
-        { label: "SY ELEC Notes", link: "https://drive.google.com/drive/folders/1KSCqptsSPjh8yzpO_Qe2LaQfN_B-l367" },
+      EE: [
+        { label: "SY EE Notes", link: "https://drive.google.com/drive/folders/1KSCqptsSPjh8yzpO_Qe2LaQfN_B-l367" },
       ],
-      ETRX: [
-        { label: "SY ETRX Notes", link: "https://drive.google.com/drive/folders/1yDx8zshr0lOLtcJ8P4scB1VRNm7XfYeP" },
+      EC: [
+        { label: "SY EC Notes", link: "https://drive.google.com/drive/folders/1yDx8zshr0lOLtcJ8P4scB1VRNm7XfYeP" },
       ],
       EXTC: [
         { label: "SY EXTC Notes", link: "https://drive.google.com/drive/folders/19WGMcTLnPPikWUFHtdVRiWGtWEc-jpDb" },
