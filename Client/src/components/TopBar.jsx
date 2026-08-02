@@ -2,8 +2,8 @@ import vjtiLogo from '../assets/vjti-logo.png';
 
 export default function TopBar() {
   return (
-    <div className="sticky top-0 z-50 flex items-center justify-center flex-wrap gap-3.5 py-4 px-6 -mx-6 bg-cream/82 backdrop-blur-[12px] border-b border-navy-soft text-center">
-      <div className="w-[46px] h-[46px] rounded-[10px] overflow-hidden border border-navy-soft shrink-0">
+    <div className="sticky top-0 z-50 flex items-center justify-center flex-wrap gap-3.5 py-4 px-6 -mx-6 bg-cream/82 backdrop-blur-md border-b border-navy-soft text-center">
+      <div className="w-11.5 h-11.5 rounded-[10px] overflow-hidden border border-navy-soft shrink-0">
         <img src={vjtiLogo} alt="VJTI logo" className="w-full h-full object-cover" />
       </div>
       <span className="text-[15px] font-medium tracking-wide text-navy">

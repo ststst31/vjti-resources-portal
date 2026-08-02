@@ -3,7 +3,7 @@ import { BRANCHES, NOTES } from '../data/constants';
 
 export default function BranchGrid({ currentYear, showToast, onOpenModal }) {
   return (
-    <div className="grid grid-cols-3 gap-[18px] max-[880px]:grid-cols-2 max-[480px]:grid-cols-1">
+    <div className="grid grid-cols-3 gap-4.5 max-[880px]:grid-cols-2 max-[480px]:grid-cols-1">
       {BRANCHES.map((branch) => {
         const resources = (NOTES[currentYear] && NOTES[currentYear][branch.code]) || [];
 

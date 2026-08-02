@@ -26,7 +26,7 @@ export default function PortalPage() {
     <>
       <AmbientBackground />
 
-      <div className="relative z-10 max-w-[1080px] mx-auto px-6 pb-20">
+      <div className="relative z-10 max-w-270 mx-auto px-6 pb-20">
         <TopBar />
         <Masthead />
         <SectionNav showToast={showToast} />

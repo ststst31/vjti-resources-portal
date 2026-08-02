@@ -11,10 +11,10 @@ export default function ResourceModal({ branch, resources, currentYear, onClose 
 
   return (
     <div
-      className="modal-backdrop fixed inset-0 bg-navy/35 backdrop-blur-[6px] flex items-center justify-center z-[200] p-6"
+      className="modal-backdrop fixed inset-0 bg-navy/35 backdrop-blur-[6px] flex items-center justify-center z-200 p-6"
       onClick={handleOverlayClick}
     >
-      <div className="modal-slide-up max-w-[420px] w-full max-h-[70vh] overflow-y-auto p-[26px] rounded-[14px] border border-navy-soft bg-cream shadow-[0_24px_50px_rgba(15,42,71,0.2)]">
+      <div className="modal-slide-up max-w-105 w-full max-h-[70vh] overflow-y-auto p-6.5 rounded-[14px] border border-navy-soft bg-cream shadow-[0_24px_50px_rgba(15,42,71,0.2)]">
         <div className="font-serif font-semibold text-[1.25rem] mb-1 text-navy">
           {branch.name}
         </div>
@@ -30,7 +30,7 @@ export default function ResourceModal({ branch, resources, currentYear, onClose 
               href={r.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between py-[13px] px-4 mb-2 rounded-[10px] border border-navy-soft bg-light-blue-tint text-navy no-underline text-sm transition-colors duration-200 hover:bg-light-blue-tint-strong hover:border-navy-mid"
+              className="flex items-center justify-between py-3.25 px-4 mb-2 rounded-[10px] border border-navy-soft bg-light-blue-tint text-navy no-underline text-sm transition-colors duration-200 hover:bg-light-blue-tint-strong hover:border-navy-mid"
             >
               <span>{r.label}</span>
               <span>→</span>

@@ -39,14 +39,14 @@ export default function SectionNav({ showToast }) {
     >
       <button
         id="notesTab"
-        className="font-sans text-[14.5px] font-semibold text-navy bg-transparent border-none border-b-2 border-b-navy py-3.5 px-[18px] cursor-pointer transition-colors duration-200"
+        className="font-sans text-[14.5px] font-semibold text-navy bg-transparent border-none border-b-2 border-b-navy py-3.5 px-4.5 cursor-pointer transition-colors duration-200"
       >
         Notes
       </button>
       <button
         id="internshipTab"
         onClick={handleInternship}
-        className="font-sans text-[14.5px] font-medium text-navy-mid bg-transparent border-none border-b-2 border-b-transparent py-3.5 px-[18px] cursor-pointer transition-colors duration-200 hover:text-navy"
+        className="font-sans text-[14.5px] font-medium text-navy-mid bg-transparent border-none border-b-2 border-b-transparent py-3.5 px-4.5 cursor-pointer transition-colors duration-200 hover:text-navy"
       >
         Internship prep resources
       </button>

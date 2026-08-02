@@ -24,7 +24,7 @@ export default function Toast({ message, visible }) {
     <div
       role="status"
       aria-live="polite"
-      className={`fixed left-1/2 bottom-8 -translate-x-1/2 bg-navy border border-navy-deep text-cream py-[13px] px-[22px] rounded-[10px] text-[13.5px] tracking-tight shadow-[0_14px_30px_rgba(15,42,71,0.25)] z-[100] max-w-[90vw] text-center pointer-events-none transition-all duration-[250ms] ease ${
+      className={`fixed left-1/2 bottom-8 -translate-x-1/2 bg-navy border border-navy-deep text-cream py-3.25 px-5.5 rounded-[10px] text-[13.5px] tracking-tight shadow-[0_14px_30px_rgba(15,42,71,0.25)] z-100 max-w-[90vw] text-center pointer-events-none transition-all duration-250 ease ${
         visible
           ? 'opacity-100 translate-y-0'
           : 'opacity-0 translate-y-5'

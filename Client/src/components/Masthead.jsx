@@ -26,7 +26,7 @@ export default function Masthead() {
   return (
     <header ref={ref} className="reveal text-center pt-12 pb-5">
       {/* Crest */}
-      <div className="w-[104px] h-[104px] mx-auto mb-5 rounded-2xl overflow-hidden border border-navy-soft shadow-[0_14px_30px_rgba(15,42,71,0.12)]">
+      <div className="w-26 h-26 mx-auto mb-5 rounded-2xl overflow-hidden border border-navy-soft shadow-[0_14px_30px_rgba(15,42,71,0.12)]">
         <img src={vjtiLogo} alt="VJTI logo" className="w-full h-full object-cover" />
       </div>
 

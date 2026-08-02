@@ -7,7 +7,7 @@ export default function YearTabs({ currentYear, onYearChange }) {
         <span
           key={y.id}
           onClick={() => onYearChange(y.id)}
-          className={`font-mono text-[12.5px] tracking-wider py-2.5 px-[18px] rounded-full border cursor-pointer select-none transition-all duration-200 hover:-translate-y-px hover:border-navy-mid ${
+          className={`font-mono text-[12.5px] tracking-wider py-2.5 px-4.5 rounded-full border cursor-pointer select-none transition-all duration-200 hover:-translate-y-px hover:border-navy-mid ${
             y.id === currentYear
               ? 'bg-navy text-cream border-navy font-semibold'
               : 'bg-light-blue-tint text-navy-mid border-navy-soft'
