@@ -3,27 +3,41 @@ import axios from 'axios';
 
 const AuthContext = createContext(null);
 
+const API_URL = import.meta.env.VITE_API_URL || '';
+
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [authError, setAuthError] = useState(null);
 
   // On mount, check if there's an existing session
   useEffect(() => {
     axios
-      .get('/api/auth/me', { withCredentials: true })
+      .get(`${API_URL}/api/auth/me`, { withCredentials: true })
       .then((res) => setUser(res.data.user))
       .catch(() => setUser(null))
       .finally(() => setLoading(false));
   }, []);
 
-  const login = () => {
-    // Redirect to server's Google OAuth endpoint
-    window.location.href = '/api/auth/google';
+  // Called with the Google credential (ID token) from the frontend popup
+  const login = async (credentialResponse) => {
+    setAuthError(null);
+    try {
+      const res = await axios.post(
+        `${API_URL}/api/auth/google/verify`,
+        { credential: credentialResponse.credential },
+        { withCredentials: true }
+      );
+      setUser(res.data.user);
+    } catch (err) {
+      const msg = err.response?.data?.error || 'Sign-in failed. Please try again.';
+      setAuthError(msg);
+    }
   };
 
   const logout = async () => {
     try {
-      await axios.post('/api/auth/logout', {}, { withCredentials: true });
+      await axios.post(`${API_URL}/api/auth/logout`, {}, { withCredentials: true });
     } catch {
       // ignore
     }
@@ -31,7 +45,7 @@ export function AuthProvider({ children }) {
   };
 
   return (
-    <AuthContext.Provider value={{ user, loading, login, logout }}>
+    <AuthContext.Provider value={{ user, loading, authError, login, logout }}>
       {children}
     </AuthContext.Provider>
   );

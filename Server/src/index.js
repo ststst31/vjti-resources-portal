@@ -2,11 +2,7 @@ require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const session = require("express-session");
-const cookieParser = require("cookie-parser");
-const passport = require("passport");
-
-// Initialize passport strategy (must run before routes)
-require("./config/passport");
+const FileStore = require("session-file-store")(session);
 
 const authRoutes = require("./routes/auth");
 
@@ -22,24 +18,27 @@ app.use(
 );
 
 app.use(express.json());
-app.use(cookieParser());
+
+const isProduction = process.env.NODE_ENV === "production";
 
 app.use(
   session({
+    store: new FileStore({
+      path: "./sessions",  // sessions stored on disk
+      ttl: 86400,          // 1 day in seconds
+      retries: 0,
+    }),
     secret: process.env.SESSION_SECRET || "fallback-secret",
     resave: false,
     saveUninitialized: false,
     cookie: {
       maxAge: 24 * 60 * 60 * 1000, // 1 day
       httpOnly: true,
-      secure: false, // set to true in production behind HTTPS
-      sameSite: "lax",
+      secure: isProduction,           // true on HTTPS (Render), false locally
+      sameSite: isProduction ? "none" : "lax", // cross-origin cookies require "none"
     },
   })
 );
-
-app.use(passport.initialize());
-app.use(passport.session());
 
 // --------------- Routes ---------------
 app.use("/api/auth", authRoutes);
