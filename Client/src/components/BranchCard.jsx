@@ -12,7 +12,7 @@ export default function BranchCard({ branch, resources, onActivate }) {
       role="button"
       onClick={onActivate}
       onKeyDown={handleKeyDown}
-      className="relative flex flex-col justify-between gap-7 p-[22px_20px] min-h-37.5 rounded-[10px] border border-navy-soft bg-light-blue-tint backdrop-blur-[14px] cursor-pointer text-inherit no-underline transition-all duration-250 ease-[cubic-bezier(0.2,0.8,0.2,1)] hover:-translate-y-1 hover:border-navy-mid hover:bg-light-blue-tint-strong hover:shadow-[0_16px_32px_rgba(15,42,71,0.12)] focus-visible:outline-2 focus-visible:outline-navy focus-visible:outline-offset-[3px] group"
+      className="relative flex flex-col justify-between gap-5 sm:gap-7 p-[18px_16px] sm:p-[22px_20px] min-h-32 sm:min-h-37.5 rounded-[10px] border border-navy-soft bg-light-blue-tint backdrop-blur-[14px] cursor-pointer text-inherit no-underline transition-all duration-250 ease-[cubic-bezier(0.2,0.8,0.2,1)] hover:-translate-y-1 hover:border-navy-mid hover:bg-light-blue-tint-strong hover:shadow-[0_16px_32px_rgba(15,42,71,0.12)] focus-visible:outline-2 focus-visible:outline-navy focus-visible:outline-offset-[3px] group"
     >
       <span className="font-mono text-[11.5px] tracking-widest text-navy-mid">
         {branch.code}

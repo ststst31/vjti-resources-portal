@@ -26,7 +26,7 @@ export default function PortalPage() {
     <>
       <AmbientBackground />
 
-      <div className="relative z-10 max-w-270 mx-auto px-6 pb-20">
+      <div className="relative z-10 max-w-270 mx-auto px-4 sm:px-6 pb-20">
         <TopBar />
         <Masthead />
         <SectionNav showToast={showToast} />
@@ -35,7 +35,7 @@ export default function PortalPage() {
         <main>
           <YearTabs currentYear={currentYear} onYearChange={setCurrentYear} />
 
-          <p className="text-center text-[13px] text-navy-mid tracking-[0.06em] uppercase my-7">
+          <p className="text-center text-[12px] sm:text-[13px] text-navy-mid tracking-[0.06em] uppercase my-5 sm:my-7">
             {yearLabel} · choose your branch
           </p>
 
@@ -47,7 +47,7 @@ export default function PortalPage() {
         </main>
 
         {/* Footer */}
-        <footer className="text-center mt-16 text-[12.5px] text-navy-mid tracking-tight">
+        <footer className="text-center mt-12 sm:mt-16 text-[11.5px] sm:text-[12.5px] text-navy-mid tracking-tight px-2">
           Maintained by the VJTI Academics Vertical · links open your branch's notes in Google Drive
         </footer>
       </div>

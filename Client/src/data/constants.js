@@ -37,6 +37,12 @@ export const NOTES = {
     EXTC: [
       { label: 'SY EXTC Notes', link: 'https://drive.google.com/drive/folders/19WGMcTLnPPikWUFHtdVRiWGtWEc-jpDb' },
     ],
+    TEXT: [
+      { label: 'SY TEXTILE Notes', link: 'https://drive.google.com/drive/folders/1UpaVkrRyHO3K4LPPsj5F7ZBSQWDQilqT?usp=drive_link' },
+    ],
+    MECH: [
+      { label: 'SY MECH Notes', link: 'https://drive.google.com/drive/folders/1qx3XZhqJVUTwgfnOU_XYrC_K5CC1sczb?usp=drive_link' },
+    ],
   },
   3: {},
   4: {},

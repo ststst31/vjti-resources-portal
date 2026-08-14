@@ -16,7 +16,7 @@ export default function LoginPage() {
 
       <div className="relative z-10 min-h-screen flex flex-col items-center justify-center px-6 text-center">
         {/* Login Card */}
-        <div className="max-w-95 w-full px-8 py-10 rounded-[14px] border border-navy-soft bg-light-blue-tint backdrop-blur-md shadow-[0_18px_40px_rgba(15,42,71,0.12)]">
+        <div className="max-w-95 w-full px-6 sm:px-8 py-8 sm:py-10 rounded-[14px] border border-navy-soft bg-light-blue-tint backdrop-blur-md shadow-[0_18px_40px_rgba(15,42,71,0.12)]">
           {/* Crest */}
           <div className="w-16 h-16 mx-auto mb-5 rounded-xl overflow-hidden border border-navy-soft">
             <img src={vjtiLogo} alt="VJTI logo" className="w-full h-full object-cover" />

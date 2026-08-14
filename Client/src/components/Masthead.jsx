@@ -34,7 +34,7 @@ export default function Masthead() {
         Veermata Jijabai Technological Institute
       </div>
 
-      <h1 className="font-serif font-bold text-[clamp(2.6rem,7vw,4rem)] tracking-tight uppercase text-navy whitespace-nowrap mb-3">
+      <h1 className="font-serif font-bold text-[clamp(1.8rem,7vw,4rem)] tracking-tight uppercase text-navy leading-[1.1] mb-3">
         Resource portal
       </h1>
 
